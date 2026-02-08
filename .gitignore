@@ -11,7 +11,7 @@ expo-env.d.ts
 
 # Native
 ios/
-android/
+# android/ (Unignored to commit native files)
 *.orig.*
 *.jks
 *.p8
